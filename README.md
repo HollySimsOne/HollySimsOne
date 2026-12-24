@@ -1,16 +1,24 @@
-## Hi there 👋
+# Good morning, I'm HollySimsOne
 
-<!--
-**HollySimsOne/HollySimsOne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Learning something new every day
 
-Here are some ideas to get you started:
+> Hello there! I'm a test automation engineer who enjoys hiking. Writes Kotlin. Speaks Romanian. 🙌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Go` · `Go & Docker` · `Java & Kotlin` · `Kotlin & Android` · `TypeScript & Node.js` · `Python & FastAPI`
+
+### On my radar
+
+- type systems
+- automation
+
+### Right now
+
+- 📚 Learning Zig and Java
+- 🔨 Building a parser for an obscure format
+
+### Off-screen
+
+- Enjoys reading papers and blogging
+- A firm believer in good documentation
+
+_Have a good one!_
